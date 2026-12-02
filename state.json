@@ -55,10 +55,11 @@
   "2026-11-23": "1123 Happy Fibonacci Day!",
   "2026-11-24": "2026-11-24 HEADS UP. We learn that CS staff will be doing system work tomorrow (Wednesday) and Thursday. Potentially during the day CS services will be impacted. Now, as most of you know, most of my systems used in class are not supported by CS, so we hope not to be impacted. I am looking into this now, but in any case, forewarned is forearmed.",
   "2026-11-25": "2026-11-25 UPDATE. Looks like we are in the clear with respect to impact from CS lab maintenance. (Touch wood) our services, web sites, repo etc should all be unaffected.",
-  "2026-11-28": "2026-11-28 We're entering the last full week of semester. This is the time for a team to refactor, adjust or improve a system based on prior observations of full deployment. The goal of course is to deliver the improved system. Our final week (next week) is typically consumed by fleshing out our final delivery report, tuning the poster, preening code (polishing it the way we should have crafted it in the first place) and so on. Not a comfortable time to have to be hacking code. Trying to build the plane as we fly it is rarely fun. Now is thus the time to make sure we have covered all the client's needs. Re-trace back to specs and lots, assess honestly what was exposed in testing. Don't just apply Bandaids, bake in the quality."
+  "2026-11-28": "2026-11-28 We're entering the last full week of semester. This is the time for a team to refactor, adjust or improve a system based on prior observations of full deployment. The goal of course is to deliver the improved system. Our final week (next week) is typically consumed by fleshing out our final delivery report, tuning the poster, preening code (polishing it the way we should have crafted it in the first place) and so on. Not a comfortable time to have to be hacking code. Trying to build the plane as we fly it is rarely fun. Now is thus the time to make sure we have covered all the client's needs. Re-trace back to specs and lots, assess honestly what was exposed in testing. Don't just apply Bandaids, bake in the quality.",
+  "2026-12-01": "2026-12-01 Discussion on legal issues that arise in software engineering."
  },
  "pending_questions": [],
- "last_run": "2026-11-28T15:10:37.023440Z",
+ "last_run": "2026-12-02T01:10:54.617967Z",
  "last_error_notified": "2026-10-13T03:03:45.576590Z",
  "created_tasks": [
   {
