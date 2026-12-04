@@ -57,10 +57,11 @@
     "2026-11-25": "2026-11-25 UPDATE. Looks like we are in the clear with respect to impact from CS lab maintenance. (Touch wood) our services, web sites, repo etc should all be unaffected.",
     "2026-11-28": "2026-11-28 We're entering the last full week of semester. This is the time for a team to refactor, adjust or improve a system based on prior observations of full deployment. The goal of course is to deliver the improved system. Our final week (next week) is typically consumed by fleshing out our final delivery report, tuning the poster, preening code (polishing it the way we should have crafted it in the first place) and so on. Not a comfortable time to have to be hacking code. Trying to build the plane as we fly it is rarely fun. Now is thus the time to make sure we have covered all the client's needs. Re-trace back to specs and lots, assess honestly what was exposed in testing. Don't just apply Bandaids, bake in the quality.",
     "2026-12-01": "2026-12-01 Discussion on legal issues that arise in software engineering.",
-    "2026-12-03": "2026-12-03 Lab to vet each others' posters in advance of delivery next week, then team time."
+    "2026-12-03": "2026-12-03 Lab to vet each others' posters in advance of delivery next week, then team time.",
+    "2026-12-04": "2026-12-04 This is the final big weekend before delivery week, so I'd love to get a current sense of team engagement. Per discussion in lab, I have thus opened the Q12/Q7 poll on the mentors site, just as we have done in the previous iterations. Please have at it now. I will harvest it (unlike in the past) early Monday morning. I hope we can have full participation."
   },
   "pending_questions": [],
-  "last_run": "2026-12-03T14:11:27.855901Z",
+  "last_run": "2026-12-04T22:10:51.137335Z",
   "last_error_notified": "2026-10-13T03:03:45.576590Z",
   "created_tasks": [
     {
@@ -110,6 +111,12 @@
       "task_id": "UzBXVnFWWFdyMy1IcW1Fbw",
       "due": "2026-11-23",
       "source_entry": "2026-11-19"
+    },
+    {
+      "title": "[435] Complete Q12/Q7 team engagement poll on mentors site (due Mon 8am; do it over the weekend)",
+      "task_id": "bTBVb2RXOF9BcFotZEx4Mw",
+      "due": "2026-12-07",
+      "source_entry": "2026-12-04"
     }
   ]
 }
