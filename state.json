@@ -66,10 +66,19 @@
   "2026-12-10": "2026-12-10 30 minutes to go and most reports still not in ...",
   "2026-12-12": "2026-12-12 We add this semester's score card to the string of project outcomes .",
   "2026-12-13": "2026-12-13 Project scores posted, so we all know where we stand on the course outcomes. My scoring notes will be released after the final exam is in.",
-  "2026-12-15": "2026-12-15 Happy National Bill of Rights Day!"
+  "2026-12-15": "2026-12-15 Happy National Bill of Rights Day!",
+  "2026-12-16": "2026-12-16 The final exam is open. Follow directions carefully. Best of luck to all."
  },
- "pending_questions": [],
- "last_run": "2026-12-15T12:10:27.841299Z",
+ "pending_questions": [
+  {
+   "id": "Q-20261216-1",
+   "title": "[435] Take the final exam",
+   "due": "",
+   "notes": "Blog 2026-12-16: 'The final exam is open. Follow directions carefully.' No deadline given; Chris to supply date.",
+   "asked_at": "2026-12-16T12:10:31.958073Z"
+  }
+ ],
+ "last_run": "2026-12-16T12:10:31.958102Z",
  "last_error_notified": "2026-10-13T03:03:45.576590Z",
  "created_tasks": [
   {
